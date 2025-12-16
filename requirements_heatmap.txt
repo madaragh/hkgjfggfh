@@ -1,0 +1,10 @@
+# Requirements for Heatmap Bot
+# pip install -r requirements_heatmap.txt
+
+python-telegram-bot>=20.0
+aiohttp>=3.8.0
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.5.0
+ta>=0.10.0
+
